@@ -19,7 +19,7 @@ This skill teaches Claude to find and fix those patterns in your text. Works for
 ### Option 1: Claude Code (recommended)
 
 ```bash
-git clone https://github.com/DaudAhmad-AI/humanizer-pro.git ~/.claude/skills/humanizer-pro
+git clone https://github.com/daud-shah/humanizer-pro.git ~/.claude/skills/humanizer-pro
 ```
 
 Then in Claude Code:
@@ -159,17 +159,6 @@ The skill adapts to what you're writing:
 > The dangerous part is how confident the suggestions look. I've accepted code that compiled and passed lint, then discovered later it missed the point because I stopped paying attention.
 >
 > If you treat it like autocomplete and review every line, it's useful. If you use it to avoid thinking, it will help you ship bugs faster.
-
----
-
-## Credits
-
-Pattern catalog based on [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup).
-
-Original humanizer concept by [blader](https://github.com/blader/humanizer). This is an extended rewrite with 30 patterns (up from 24), category organization, context-aware modes, and a three-pass process.
-
-Built by **Daud Ahmad** - AI/Computer Vision Engineer. [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) | [Fiverr](https://fiverr.com/YOUR_FIVERR)
-
 ---
 
 ## Version history
